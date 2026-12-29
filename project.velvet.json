@@ -1,0 +1,17 @@
+{
+  "Format": "velvet-project",
+  "Version": 1,
+  "Name": "Husk Combat Test",
+  "ProjectId": "a7f3c91d42b8e056",
+  "EngineVersion": "1.0.0",
+  "StartupScene": "scenes/main.scene.json",
+  "DefaultWindowWidth": 1280,
+  "DefaultWindowHeight": 720,
+  "DefaultQuality": "High",
+  "CreatedAt": "2026-12-28T17:45:00Z",
+  "LastOpened": "2026-12-29T05:52:42Z",
+  "Template": "Blank",
+  "CloudRepo": "https://github.com/ratalbado/game",
+  "CloudRoomCode": "WK4W-A3WV",
+  "CloudBranch": "main"
+}

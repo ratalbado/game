@@ -1,0 +1,14 @@
+<rml>
+<head>
+    <title>Husk Combat Keys</title>
+    <link type="text/rcss" href="keys.rcss"/>
+</head>
+<body>
+    <div id="keys">
+        <div class="line">Click to start</div>
+        <div class="line">WASD&nbsp;&nbsp;move&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Mouse&nbsp;&nbsp;look&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I / O&nbsp;&nbsp;zoom</div>
+        <div class="line">Left click&nbsp;&nbsp;M1s&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Right click&nbsp;&nbsp;punch&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esc&nbsp;&nbsp;free the mouse</div>
+        <div class="line">Q&nbsp;&nbsp;uppercut (takes you up)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Space&nbsp;&nbsp;jump&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;R&nbsp;&nbsp;reset&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;T&nbsp;&nbsp;bring bean</div>
+    </div>
+</body>
+</rml>

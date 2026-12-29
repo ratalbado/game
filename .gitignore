@@ -1,0 +1,7 @@
+.autosave/
+exports/
+.velvet.lock
+*.tmp
+*.log
+*.exe
+*.dll
